@@ -1,0 +1,23 @@
+# NetSpectra AI - Backend Dependencies
+
+# Web framework
+fastapi
+uvicorn[standard]
+websockets
+
+# Packet capture
+scapy
+
+# Data & ML
+pandas
+numpy
+scikit-learn
+joblib
+
+# Database
+sqlalchemy
+
+# Utilities
+python-multipart
+pydantic
+psutil

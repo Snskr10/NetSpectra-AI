@@ -1,0 +1,47 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ML artifacts (large binary files)
+backend/ml/artifacts/*.pkl
+
+# Raw and processed dataset CSVs (too large for git)
+backend/ml/data/cicids2017/
+backend/ml/data/processed/cicids2017_clean.csv
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.local
+
+# Node (for future frontend)
+node_modules/
+frontend/dist/
+
+# Logs
+*.log

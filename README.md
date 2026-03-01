@@ -25,7 +25,7 @@ A real-time DPI system that captures network packets, extracts flow features, cl
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    NetSpectra AI Backend                 │
+│                    NetSpectra AI Backend                │
 │                                                         │
 │  ┌──────────────┐    ┌───────────────────┐              │
 │  │ Scapy Capture│───►│ Feature Extractor │              │
@@ -44,10 +44,10 @@ A real-time DPI system that captures network packets, extracts flow features, cl
 │                             │                           │
 │              ┌──────────────┼──────────────┐            │
 │              ▼              ▼              ▼            │
-│        ┌──────────┐  ┌──────────┐  ┌────────────┐      │
-│        │ SQLite   │  │ REST API │  │ WebSocket  │      │
-│        │ Database │  │ /api/*   │  │ /ws/stream │      │
-│        └──────────┘  └──────────┘  └────────────┘      │
+│        ┌──────────┐  ┌──────────┐  ┌────────────┐       │
+│        │ SQLite   │  │ REST API │  │ WebSocket  │       │
+│        │ Database │  │ /api/*   │  │ /ws/stream │       │
+│        └──────────┘  └──────────┘  └────────────┘       │
 └─────────────────────────────────────────────────────────┘
 ```
 
@@ -223,5 +223,6 @@ Follow this order when building out each module:
 ## License
 
 MIT
-#   N e t S p e c t r a - A I  
+#   N e t S p e c t r a - A I 
+ 
  
